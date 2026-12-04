@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0485-max-consecutive-ones](https://github.com/aliviahossain/LeetCode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0493-reverse-pairs](https://github.com/aliviahossain/LeetCode/tree/main/0493-reverse-pairs/) | Hard |
 | [0645-set-mismatch](https://github.com/aliviahossain/LeetCode/tree/main/0645-set-mismatch/) | Easy |
+| [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aliviahossain/LeetCode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aliviahossain/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/aliviahossain/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/aliviahossain/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/aliviahossain/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0645-set-mismatch](https://github.com/aliviahossain/LeetCode/tree/main/0645-set-mismatch/) | Easy |
+| [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -157,6 +159,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/aliviahossain/LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/aliviahossain/LeetCode/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/aliviahossain/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
+| [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,4 +204,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/aliviahossain/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 <!---LeetCode Topics End-->
