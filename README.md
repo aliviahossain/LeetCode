@@ -170,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0203-remove-linked-list-elements](https://github.com/aliviahossain/LeetCode/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/aliviahossain/LeetCode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
+| [0707-design-linked-list](https://github.com/aliviahossain/LeetCode/tree/main/0707-design-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -218,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
+| [0707-design-linked-list](https://github.com/aliviahossain/LeetCode/tree/main/0707-design-linked-list/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
