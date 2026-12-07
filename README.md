@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0645-set-mismatch](https://github.com/aliviahossain/LeetCode/tree/main/0645-set-mismatch/) | Easy |
 | [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aliviahossain/LeetCode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0994-rotting-oranges](https://github.com/aliviahossain/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/aliviahossain/LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aliviahossain/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/aliviahossain/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -240,4 +241,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/aliviahossain/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aliviahossain/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0994-rotting-oranges](https://github.com/aliviahossain/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0994-rotting-oranges](https://github.com/aliviahossain/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
 <!---LeetCode Topics End-->
