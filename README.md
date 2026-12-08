@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0706-design-hashmap](https://github.com/aliviahossain/LeetCode/tree/main/0706-design-hashmap/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/aliviahossain/LeetCode/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0994-rotting-oranges](https://github.com/aliviahossain/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
+| [1046-last-stone-weight](https://github.com/aliviahossain/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/aliviahossain/LeetCode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aliviahossain/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/aliviahossain/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -68,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/aliviahossain/LeetCode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/aliviahossain/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1046-last-stone-weight](https://github.com/aliviahossain/LeetCode/tree/main/1046-last-stone-weight/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
